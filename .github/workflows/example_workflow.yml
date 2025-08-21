@@ -1,0 +1,16 @@
+name: My exmaple workflow
+
+# When
+on:
+    pull_request:
+        branch:
+            - main
+
+# What
+jobs:
+    example workflow:
+        runs-on: ubuntu-latest
+
+        steps:
+        - name: Say Hello
+            run: echo "Hello World"
